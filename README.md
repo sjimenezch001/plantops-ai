@@ -97,4 +97,4 @@ An interactive browser dashboard backed directly by `outputs/plantops_web_data.j
 ---
 
 **Author:** Santiago A. Jiménez — Industrial Engineer & Data / BI Analyst • Joinville, Santa Catarina, Brazil  
-**LinkedIn:** [linkedin.com/in/santiago-a-jimenez-a9b199227](https://www.linkedin.com/in/santiago-a-jimenez-a9b199227)
+**LinkedIn:** [linkedin.com/in/santiago-a-jimenez](https://www.linkedin.com/in/santiago-a-jimenez)
