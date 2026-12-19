@@ -1,0 +1,695 @@
+{
+  "meta": {
+    "total_batches": 6480,
+    "days_analyzed": 180,
+    "machines_count": 6,
+    "lines": [
+      "Linha A — Injeção",
+      "Linha B — Extrusão",
+      "Linha C — Termo & Sopro"
+    ],
+    "shifts": [
+      "Turno 1 (Manhã)",
+      "Turno 2 (Tarde)",
+      "Turno 3 (Noite)"
+    ]
+  },
+  "overall": {
+    "oee_pct": 80.4,
+    "availability_pct": 94.5,
+    "performance_pct": 87.9,
+    "quality_pct": 96.9,
+    "scrap_rate_pct": 3.14,
+    "total_units": 3757111,
+    "total_scrap_units": 117965,
+    "scrap_cost_6m_usd": 50759,
+    "downtime_hours": 1436.6
+  },
+  "by_machine_shift": [
+    {
+      "line_id": "Linha A — Injeção",
+      "machine_id": "INJ-01",
+      "machine_type": "Injetora 250T",
+      "shift": "Turno 1 (Manhã)",
+      "batches": 360,
+      "availability_pct": 94.9,
+      "performance_pct": 87.97,
+      "quality_pct": 97.29,
+      "oee_pct": 81.22,
+      "scrap_rate_pct": 2.71,
+      "total_units": 180324,
+      "total_scrap_units": 4893,
+      "scrap_cost_usd": 2055.06,
+      "total_downtime_min": 4406.7,
+      "unplanned_stops": 56,
+      "mttr_min": 45.9,
+      "avg_vibration": 2.83,
+      "avg_temp_c": 215.4,
+      "avg_hours_since_pm": 183.3
+    },
+    {
+      "line_id": "Linha A — Injeção",
+      "machine_id": "INJ-01",
+      "machine_type": "Injetora 250T",
+      "shift": "Turno 2 (Tarde)",
+      "batches": 360,
+      "availability_pct": 95.7,
+      "performance_pct": 88.33,
+      "quality_pct": 97.25,
+      "oee_pct": 82.21,
+      "scrap_rate_pct": 2.75,
+      "total_units": 182588,
+      "total_scrap_units": 5017,
+      "scrap_cost_usd": 2107.14,
+      "total_downtime_min": 3712.0,
+      "unplanned_stops": 49,
+      "mttr_min": 36.3,
+      "avg_vibration": 2.83,
+      "avg_temp_c": 215.2,
+      "avg_hours_since_pm": 181.3
+    },
+    {
+      "line_id": "Linha A — Injeção",
+      "machine_id": "INJ-01",
+      "machine_type": "Injetora 250T",
+      "shift": "Turno 3 (Noite)",
+      "batches": 360,
+      "availability_pct": 94.66,
+      "performance_pct": 87.96,
+      "quality_pct": 96.89,
+      "oee_pct": 80.68,
+      "scrap_rate_pct": 3.11,
+      "total_units": 179860,
+      "total_scrap_units": 5588,
+      "scrap_cost_usd": 2346.96,
+      "total_downtime_min": 4612.8,
+      "unplanned_stops": 67,
+      "mttr_min": 45.1,
+      "avg_vibration": 2.83,
+      "avg_temp_c": 215.3,
+      "avg_hours_since_pm": 184.3
+    },
+    {
+      "line_id": "Linha A — Injeção",
+      "machine_id": "INJ-02",
+      "machine_type": "Injetora 350T",
+      "shift": "Turno 1 (Manhã)",
+      "batches": 360,
+      "availability_pct": 94.16,
+      "performance_pct": 87.22,
+      "quality_pct": 96.65,
+      "oee_pct": 79.38,
+      "scrap_rate_pct": 3.35,
+      "total_units": 152047,
+      "total_scrap_units": 5089,
+      "scrap_cost_usd": 2849.84,
+      "total_downtime_min": 5044.9,
+      "unplanned_stops": 70,
+      "mttr_min": 47.3,
+      "avg_vibration": 3.77,
+      "avg_temp_c": 222.5,
+      "avg_hours_since_pm": 181.1
+    },
+    {
+      "line_id": "Linha A — Injeção",
+      "machine_id": "INJ-02",
+      "machine_type": "Injetora 350T",
+      "shift": "Turno 2 (Tarde)",
+      "batches": 360,
+      "availability_pct": 93.81,
+      "performance_pct": 87.36,
+      "quality_pct": 96.49,
+      "oee_pct": 79.07,
+      "scrap_rate_pct": 3.51,
+      "total_units": 151730,
+      "total_scrap_units": 5331,
+      "scrap_cost_usd": 2985.36,
+      "total_downtime_min": 5348.6,
+      "unplanned_stops": 71,
+      "mttr_min": 54.0,
+      "avg_vibration": 3.77,
+      "avg_temp_c": 222.5,
+      "avg_hours_since_pm": 181.0
+    },
+    {
+      "line_id": "Linha A — Injeção",
+      "machine_id": "INJ-02",
+      "machine_type": "Injetora 350T",
+      "shift": "Turno 3 (Noite)",
+      "batches": 360,
+      "availability_pct": 93.06,
+      "performance_pct": 87.36,
+      "quality_pct": 96.12,
+      "oee_pct": 78.15,
+      "scrap_rate_pct": 3.88,
+      "total_units": 150530,
+      "total_scrap_units": 5848,
+      "scrap_cost_usd": 3274.88,
+      "total_downtime_min": 5993.1,
+      "unplanned_stops": 83,
+      "mttr_min": 47.4,
+      "avg_vibration": 3.78,
+      "avg_temp_c": 222.9,
+      "avg_hours_since_pm": 182.9
+    },
+    {
+      "line_id": "Linha B — Extrusão",
+      "machine_id": "EXT-01",
+      "machine_type": "Extrusora Dupla Rosca",
+      "shift": "Turno 1 (Manhã)",
+      "batches": 360,
+      "availability_pct": 93.45,
+      "performance_pct": 87.08,
+      "quality_pct": 96.4,
+      "oee_pct": 78.44,
+      "scrap_rate_pct": 3.6,
+      "total_units": 234342,
+      "total_scrap_units": 8432,
+      "scrap_cost_usd": 4047.36,
+      "total_downtime_min": 5663.0,
+      "unplanned_stops": 75,
+      "mttr_min": 49.8,
+      "avg_vibration": 4.04,
+      "avg_temp_c": 198.2,
+      "avg_hours_since_pm": 176.8
+    },
+    {
+      "line_id": "Linha B — Extrusão",
+      "machine_id": "EXT-01",
+      "machine_type": "Extrusora Dupla Rosca",
+      "shift": "Turno 2 (Tarde)",
+      "batches": 360,
+      "availability_pct": 93.73,
+      "performance_pct": 87.1,
+      "quality_pct": 96.21,
+      "oee_pct": 78.54,
+      "scrap_rate_pct": 3.79,
+      "total_units": 235129,
+      "total_scrap_units": 8923,
+      "scrap_cost_usd": 4283.04,
+      "total_downtime_min": 5418.3,
+      "unplanned_stops": 72,
+      "mttr_min": 49.7,
+      "avg_vibration": 4.04,
+      "avg_temp_c": 198.1,
+      "avg_hours_since_pm": 177.8
+    },
+    {
+      "line_id": "Linha B — Extrusão",
+      "machine_id": "EXT-01",
+      "machine_type": "Extrusora Dupla Rosca",
+      "shift": "Turno 3 (Noite)",
+      "batches": 360,
+      "availability_pct": 92.51,
+      "performance_pct": 87.41,
+      "quality_pct": 96.15,
+      "oee_pct": 77.74,
+      "scrap_rate_pct": 3.85,
+      "total_units": 232868,
+      "total_scrap_units": 8969,
+      "scrap_cost_usd": 4305.12,
+      "total_downtime_min": 6474.1,
+      "unplanned_stops": 83,
+      "mttr_min": 51.0,
+      "avg_vibration": 4.02,
+      "avg_temp_c": 198.8,
+      "avg_hours_since_pm": 176.9
+    },
+    {
+      "line_id": "Linha B — Extrusão",
+      "machine_id": "EXT-02",
+      "machine_type": "Extrusora de Perfil",
+      "shift": "Turno 1 (Manhã)",
+      "batches": 360,
+      "availability_pct": 95.66,
+      "performance_pct": 88.23,
+      "quality_pct": 97.27,
+      "oee_pct": 82.09,
+      "scrap_rate_pct": 2.73,
+      "total_units": 218759,
+      "total_scrap_units": 5973,
+      "scrap_cost_usd": 2628.12,
+      "total_downtime_min": 3751.8,
+      "unplanned_stops": 46,
+      "mttr_min": 41.2,
+      "avg_vibration": 2.67,
+      "avg_temp_c": 195.2,
+      "avg_hours_since_pm": 186.4
+    },
+    {
+      "line_id": "Linha B — Extrusão",
+      "machine_id": "EXT-02",
+      "machine_type": "Extrusora de Perfil",
+      "shift": "Turno 2 (Tarde)",
+      "batches": 360,
+      "availability_pct": 94.91,
+      "performance_pct": 88.25,
+      "quality_pct": 97.31,
+      "oee_pct": 81.5,
+      "scrap_rate_pct": 2.69,
+      "total_units": 217093,
+      "total_scrap_units": 5847,
+      "scrap_cost_usd": 2572.68,
+      "total_downtime_min": 4399.2,
+      "unplanned_stops": 47,
+      "mttr_min": 39.5,
+      "avg_vibration": 2.64,
+      "avg_temp_c": 195.1,
+      "avg_hours_since_pm": 182.0
+    },
+    {
+      "line_id": "Linha B — Extrusão",
+      "machine_id": "EXT-02",
+      "machine_type": "Extrusora de Perfil",
+      "shift": "Turno 3 (Noite)",
+      "batches": 360,
+      "availability_pct": 95.05,
+      "performance_pct": 88.14,
+      "quality_pct": 96.88,
+      "oee_pct": 81.15,
+      "scrap_rate_pct": 3.12,
+      "total_units": 217131,
+      "total_scrap_units": 6781,
+      "scrap_cost_usd": 2983.64,
+      "total_downtime_min": 4280.2,
+      "unplanned_stops": 54,
+      "mttr_min": 44.6,
+      "avg_vibration": 2.67,
+      "avg_temp_c": 195.6,
+      "avg_hours_since_pm": 184.9
+    },
+    {
+      "line_id": "Linha C — Termo & Sopro",
+      "machine_id": "SOP-01",
+      "machine_type": "Sopradora Industrial",
+      "shift": "Turno 1 (Manhã)",
+      "batches": 360,
+      "availability_pct": 94.62,
+      "performance_pct": 87.92,
+      "quality_pct": 96.97,
+      "oee_pct": 80.67,
+      "scrap_rate_pct": 3.03,
+      "total_units": 196032,
+      "total_scrap_units": 5945,
+      "scrap_cost_usd": 2318.55,
+      "total_downtime_min": 4644.8,
+      "unplanned_stops": 49,
+      "mttr_min": 48.9,
+      "avg_vibration": 3.27,
+      "avg_temp_c": 205.4,
+      "avg_hours_since_pm": 185.3
+    },
+    {
+      "line_id": "Linha C — Termo & Sopro",
+      "machine_id": "SOP-01",
+      "machine_type": "Sopradora Industrial",
+      "shift": "Turno 2 (Tarde)",
+      "batches": 360,
+      "availability_pct": 94.51,
+      "performance_pct": 87.74,
+      "quality_pct": 96.75,
+      "oee_pct": 80.23,
+      "scrap_rate_pct": 3.25,
+      "total_units": 195402,
+      "total_scrap_units": 6344,
+      "scrap_cost_usd": 2474.16,
+      "total_downtime_min": 4742.3,
+      "unplanned_stops": 67,
+      "mttr_min": 42.6,
+      "avg_vibration": 3.25,
+      "avg_temp_c": 205.3,
+      "avg_hours_since_pm": 184.1
+    },
+    {
+      "line_id": "Linha C — Termo & Sopro",
+      "machine_id": "SOP-01",
+      "machine_type": "Sopradora Industrial",
+      "shift": "Turno 3 (Noite)",
+      "batches": 360,
+      "availability_pct": 94.22,
+      "performance_pct": 87.72,
+      "quality_pct": 96.52,
+      "oee_pct": 79.77,
+      "scrap_rate_pct": 3.48,
+      "total_units": 194752,
+      "total_scrap_units": 6774,
+      "scrap_cost_usd": 2641.86,
+      "total_downtime_min": 4995.2,
+      "unplanned_stops": 71,
+      "mttr_min": 41.2,
+      "avg_vibration": 3.29,
+      "avg_temp_c": 205.5,
+      "avg_hours_since_pm": 186.8
+    },
+    {
+      "line_id": "Linha C — Termo & Sopro",
+      "machine_id": "TRM-01",
+      "machine_type": "Termoformadora",
+      "shift": "Turno 1 (Manhã)",
+      "batches": 360,
+      "availability_pct": 95.39,
+      "performance_pct": 88.5,
+      "quality_pct": 97.47,
+      "oee_pct": 82.29,
+      "scrap_rate_pct": 2.53,
+      "total_units": 273522,
+      "total_scrap_units": 6917,
+      "scrap_cost_usd": 2144.27,
+      "total_downtime_min": 3984.7,
+      "unplanned_stops": 50,
+      "mttr_min": 40.1,
+      "avg_vibration": 2.36,
+      "avg_temp_c": 172.1,
+      "avg_hours_since_pm": 180.9
+    },
+    {
+      "line_id": "Linha C — Termo & Sopro",
+      "machine_id": "TRM-01",
+      "machine_type": "Termoformadora",
+      "shift": "Turno 2 (Tarde)",
+      "batches": 360,
+      "availability_pct": 94.93,
+      "performance_pct": 88.65,
+      "quality_pct": 97.36,
+      "oee_pct": 81.93,
+      "scrap_rate_pct": 2.64,
+      "total_units": 272645,
+      "total_scrap_units": 7196,
+      "scrap_cost_usd": 2230.76,
+      "total_downtime_min": 4384.5,
+      "unplanned_stops": 59,
+      "mttr_min": 38.8,
+      "avg_vibration": 2.35,
+      "avg_temp_c": 172.3,
+      "avg_hours_since_pm": 179.6
+    },
+    {
+      "line_id": "Linha C — Termo & Sopro",
+      "machine_id": "TRM-01",
+      "machine_type": "Termoformadora",
+      "shift": "Turno 3 (Noite)",
+      "batches": 360,
+      "availability_pct": 94.98,
+      "performance_pct": 88.51,
+      "quality_pct": 97.03,
+      "oee_pct": 81.56,
+      "scrap_rate_pct": 2.97,
+      "total_units": 272357,
+      "total_scrap_units": 8098,
+      "scrap_cost_usd": 2510.38,
+      "total_downtime_min": 4341.2,
+      "unplanned_stops": 51,
+      "mttr_min": 42.3,
+      "avg_vibration": 2.39,
+      "avg_temp_c": 172.3,
+      "avg_hours_since_pm": 180.6
+    }
+  ],
+  "pareto": [
+    {
+      "downtime_reason": "Setup / Troca de Molde",
+      "events": 1007,
+      "total_min": 35413.2,
+      "share_pct": 41.1,
+      "cum_pct": 41.1
+    },
+    {
+      "downtime_reason": "Falha Mecânica / Rolamento",
+      "events": 373,
+      "total_min": 19997.0,
+      "share_pct": 23.2,
+      "cum_pct": 64.3
+    },
+    {
+      "downtime_reason": "Ajuste de Qualidade / Refugo",
+      "events": 214,
+      "total_min": 11900.4,
+      "share_pct": 13.8,
+      "cum_pct": 78.1
+    },
+    {
+      "downtime_reason": "Desvio Térmico",
+      "events": 194,
+      "total_min": 10502.6,
+      "share_pct": 12.2,
+      "cum_pct": 90.3
+    },
+    {
+      "downtime_reason": "Falta de Material",
+      "events": 339,
+      "total_min": 8384.2,
+      "share_pct": 9.7,
+      "cum_pct": 100.0
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2026-06",
+      "availability_pct": 94.5,
+      "quality_pct": 96.9,
+      "scrap_rate_pct": 3.11,
+      "scrap_cost_usd": 8327.0
+    },
+    {
+      "month": "2026-07",
+      "availability_pct": 94.2,
+      "quality_pct": 96.9,
+      "scrap_rate_pct": 3.14,
+      "scrap_cost_usd": 8657.0
+    },
+    {
+      "month": "2026-08",
+      "availability_pct": 94.4,
+      "quality_pct": 96.8,
+      "scrap_rate_pct": 3.22,
+      "scrap_cost_usd": 8966.0
+    },
+    {
+      "month": "2026-09",
+      "availability_pct": 94.4,
+      "quality_pct": 96.8,
+      "scrap_rate_pct": 3.24,
+      "scrap_cost_usd": 8762.0
+    },
+    {
+      "month": "2026-10",
+      "availability_pct": 94.5,
+      "quality_pct": 97.0,
+      "scrap_rate_pct": 3.01,
+      "scrap_cost_usd": 8362.0
+    },
+    {
+      "month": "2026-11",
+      "availability_pct": 94.8,
+      "quality_pct": 96.9,
+      "scrap_rate_pct": 3.13,
+      "scrap_cost_usd": 7685.0
+    }
+  ],
+  "ml": {
+    "train_batches": 5184,
+    "test_batches": 1296,
+    "positive_rate_pct": 25.73,
+    "best_model": "HistGradientBoosting",
+    "decision_threshold": 0.72,
+    "benchmarks": [
+      {
+        "model": "Logistic Regression",
+        "roc_auc": 0.904,
+        "pr_auc": 0.805,
+        "recall": 0.75,
+        "precision": 0.707,
+        "f1": 0.728,
+        "threshold": 0.62
+      },
+      {
+        "model": "Random Forest",
+        "roc_auc": 0.932,
+        "pr_auc": 0.858,
+        "recall": 0.759,
+        "precision": 0.795,
+        "f1": 0.777,
+        "threshold": 0.63
+      },
+      {
+        "model": "HistGradientBoosting",
+        "roc_auc": 0.928,
+        "pr_auc": 0.864,
+        "recall": 0.741,
+        "precision": 0.812,
+        "f1": 0.775,
+        "threshold": 0.72
+      }
+    ],
+    "feature_importance": [
+      {
+        "feature": "vibration_mm_s",
+        "label": {
+          "pt": "Vibração RMS (mm/s)",
+          "en": "RMS Vibration (mm/s)",
+          "es": "Vibración RMS (mm/s)"
+        },
+        "importance_pct": 42.9
+      },
+      {
+        "feature": "temp_deviation_c",
+        "label": {
+          "pt": "Desvio Térmico (°C)",
+          "en": "Thermal Deviation (°C)",
+          "es": "Desviación Térmica (°C)"
+        },
+        "importance_pct": 25.0
+      },
+      {
+        "feature": "hours_since_pm",
+        "label": {
+          "pt": "Horas desde Manutenção Prev.",
+          "en": "Hours Since Prev. Maint.",
+          "es": "Horas desde Mant. Prev."
+        },
+        "importance_pct": 14.0
+      },
+      {
+        "feature": "pressure_deviation_bar",
+        "label": {
+          "pt": "Desvio de Pressão (bar)",
+          "en": "Pressure Deviation (bar)",
+          "es": "Desviación de Presión (bar)"
+        },
+        "importance_pct": 10.2
+      },
+      {
+        "feature": "humidity_pct",
+        "label": {
+          "pt": "Umidade da Resina/Ambiente (%)",
+          "en": "Resin/Ambient Humidity (%)",
+          "es": "Humedad de Resina/Ambiente (%)"
+        },
+        "importance_pct": 5.7
+      },
+      {
+        "feature": "shift",
+        "label": {
+          "pt": "Turno Operacional",
+          "en": "Operational Shift",
+          "es": "Turno Operacional"
+        },
+        "importance_pct": 1.5
+      },
+      {
+        "feature": "machine_id",
+        "label": {
+          "pt": "Equipamento / Máquina",
+          "en": "Machine ID",
+          "es": "Equipo / Máquina"
+        },
+        "importance_pct": 0.7
+      }
+    ],
+    "machine_radar": [
+      {
+        "line_id": "Linha A — Injeção",
+        "machine_id": "INJ-02",
+        "machine_type": "Injetora 350T",
+        "avg_risk_pct": 69.7,
+        "peak_risk_pct": 99.9,
+        "status": "CRITICAL",
+        "avg_vibration": 4.54,
+        "avg_temp_dev": 3.06,
+        "hours_since_pm": 272.0,
+        "scrap_rate_pct": 5.28,
+        "top_driver": {
+          "pt": "Vibração RMS (mm/s)",
+          "en": "RMS Vibration (mm/s)",
+          "es": "Vibración RMS (mm/s)"
+        }
+      },
+      {
+        "line_id": "Linha B — Extrusão",
+        "machine_id": "EXT-01",
+        "machine_type": "Extrusora Dupla Rosca",
+        "avg_risk_pct": 41.8,
+        "peak_risk_pct": 99.9,
+        "status": "WATCH",
+        "avg_vibration": 3.73,
+        "avg_temp_dev": 4.1,
+        "hours_since_pm": 139.0,
+        "scrap_rate_pct": 3.52,
+        "top_driver": {
+          "pt": "Vibração RMS (mm/s)",
+          "en": "RMS Vibration (mm/s)",
+          "es": "Vibración RMS (mm/s)"
+        }
+      },
+      {
+        "line_id": "Linha A — Injeção",
+        "machine_id": "INJ-01",
+        "machine_type": "Injetora 250T",
+        "avg_risk_pct": 40.9,
+        "peak_risk_pct": 99.8,
+        "status": "WATCH",
+        "avg_vibration": 3.02,
+        "avg_temp_dev": 2.82,
+        "hours_since_pm": 206.0,
+        "scrap_rate_pct": 3.27,
+        "top_driver": {
+          "pt": "Vibração RMS (mm/s)",
+          "en": "RMS Vibration (mm/s)",
+          "es": "Vibración RMS (mm/s)"
+        }
+      },
+      {
+        "line_id": "Linha B — Extrusão",
+        "machine_id": "EXT-02",
+        "machine_type": "Extrusora de Perfil",
+        "avg_risk_pct": 24.7,
+        "peak_risk_pct": 97.8,
+        "status": "HEALTHY",
+        "avg_vibration": 2.81,
+        "avg_temp_dev": 3.1,
+        "hours_since_pm": 234.0,
+        "scrap_rate_pct": 2.85,
+        "top_driver": {
+          "pt": "Horas desde Manutenção Prev.",
+          "en": "Hours Since Prev. Maint.",
+          "es": "Horas desde Mant. Prev."
+        }
+      },
+      {
+        "line_id": "Linha C — Termo & Sopro",
+        "machine_id": "SOP-01",
+        "machine_type": "Sopradora Industrial",
+        "avg_risk_pct": 22.2,
+        "peak_risk_pct": 98.3,
+        "status": "HEALTHY",
+        "avg_vibration": 3.45,
+        "avg_temp_dev": 3.12,
+        "hours_since_pm": 210.0,
+        "scrap_rate_pct": 2.56,
+        "top_driver": {
+          "pt": "Vibração RMS (mm/s)",
+          "en": "RMS Vibration (mm/s)",
+          "es": "Vibración RMS (mm/s)"
+        }
+      },
+      {
+        "line_id": "Linha C — Termo & Sopro",
+        "machine_id": "TRM-01",
+        "machine_type": "Termoformadora",
+        "avg_risk_pct": 18.0,
+        "peak_risk_pct": 93.5,
+        "status": "HEALTHY",
+        "avg_vibration": 2.1,
+        "avg_temp_dev": 2.35,
+        "hours_since_pm": 132.0,
+        "scrap_rate_pct": 2.56,
+        "top_driver": {
+          "pt": "Desvio de Pressão (bar)",
+          "en": "Pressure Deviation (bar)",
+          "es": "Desviación de Presión (bar)"
+        }
+      }
+    ],
+    "est_annual_savings_usd": 107515
+  }
+}
