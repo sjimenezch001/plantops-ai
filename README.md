@@ -4,7 +4,7 @@
 
 End-to-end **Industry 4.0** analytics and predictive maintenance portfolio project for plastics manufacturing (injection molding, extrusion, thermoforming, and blow molding). Combines reproducible **SQL OEE / Scrap / Downtime Pareto** reporting with a leak-free **chronological Machine Learning pipeline (Scikit-Learn)** and holdout root-cause attribution.
 
-> **Executed Walkthrough Notebook:** Open [`notebooks/plantops_analysis.ipynb`](notebooks/plantops_analysis.ipynb) directly on GitHub to inspect the SQL OEE query, downtime Pareto, chronological ML benchmark, and 7-day risk radar.
+> **Executed Walkthrough Notebook:** Open [`notebooks/plantops_analysis.ipynb`](notebooks/plantops_analysis.ipynb) directly on GitHub (or via [nbviewer](https://nbviewer.org/github/sjimenezch001/plantops-ai/blob/main/notebooks/plantops_analysis.ipynb)) to inspect the SQL OEE query, downtime Pareto, chronological ML benchmark, and 7-day risk radar.
 
 ---
 
